@@ -126,14 +126,14 @@ const PUBLICATIONS = [
  },
  {
   "title": "Bimetallic Gold–Silver Nanostructures Drive Low Overpotentials for Electrochemical Carbon Dioxide Reduction",
-  "authors": "JW Park†, W Choi†, J Noh†, W Park, GH Gu, J Park, Y Jung, H Song (†equal contribution)",
+  "authors": "JW Park†, W Choi†, J Noh†, W Park, GH Gu, J Park, Y Jung, H Song",
   "venue": "ACS Applied Materials & Interfaces 14 (5), 6604-6614",
   "year": 2022,
   "url": "https://doi.org/10.1021/acsami.1c20852"
  },
  {
   "title": "Synthesizability of materials stoichiometry using semi-supervised learning",
-  "authors": "J Jang, J Noh, L Zhou, GH Gu, JM Gregoire, Y Jung",
+  "authors": "J Jang†, J Noh†, L Zhou, GH Gu, JM Gregoire, Y Jung",
   "venue": "Matter 7 (6), 2294-2312",
   "year": 2024,
   "url": "https://doi.org/10.1016/j.matt.2024.05.002"
@@ -189,14 +189,14 @@ const PUBLICATIONS = [
  },
  {
   "title": "A structure translation model for crystal compounds",
-  "authors": "J Noh†, T Jin†, J Lee, et al., Y Jung",
+  "authors": "S Kim†, J Noh†, T Jin, J Lee, Y Jung",
   "venue": "npj Computational Materials 9, 142",
   "year": 2023,
   "url": "https://www.nature.com/articles/s41524-023-01094-5"
  },
  {
   "title": "Recent advances in data-driven and artificial intelligence-integrated perovskite solar cells: From design to self-driving laboratories",
-  "authors": "J Lee, J Noh, H Lee, Y-L Lee, J Im, J Seo",
+  "authors": "J Lee†, J Noh†, H Lee, Y-L Lee, J Im, J Seo",
   "venue": "InfoMat, 2026",
   "year": 2026,
   "url": "https://doi.org/10.1002/inf2.70124"
