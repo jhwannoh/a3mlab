@@ -101,6 +101,9 @@ const SITE = {
     { name: "장영서", joined: "2026-Fall", photo: "",
       en: { role: "Undergraduate Researcher", topic: "" },
       kr: { role: "학부연구생", topic: "" } },
+   { name: "이강인 Kangin Lee", joined: "2026-Fall", photo: "",
+      en: { role: "Undergraduate Researcher", topic: "" },
+      kr: { role: "학부연구생", topic: "" } },
     { name: "산지니 Sanjini", joined: "2026", photo: "",
       en: { role: "Virtual Researcher (PNU mascot)", topic: "PNU's eagle mascot, holding the seat warm for A³Mlab's founding students." },
       kr: { role: "가상 연구원 (부산대 마스코트)", topic: "부산대 독수리 마스코트. 창립 멤버가 올 때까지 자리를 지키고 있습니다." } }
