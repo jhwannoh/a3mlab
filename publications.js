@@ -12,6 +12,13 @@ const PUBLICATIONS = [
   "year": 2026,
   "url": "https://doi.org/10.1021/acsenergylett.6c02079"
  },
+{
+  "title": "Accelerating green heterocyclic synthesis: Convergence of AI, automation, and sustainable chemistry",
+  "authors": "NA Ahmad Shah, A Mottafegh, S-H Yoo, J Kim, M Byeon, J Noh, Y-L Lee, JS Myung, G-N Ahn",
+  "venue": "Bulletin of the Korean Chemical Society, 2026",
+  "year": 2026,
+  "url": "https://doi.org/10.1002/bkcs.70227"
+ },
  {
   "title": "Evaluating global optimization and generative methods for low-energy and diverse crystal structure prediction via two case studies",
   "authors": "S An, S Kim, J Kim, J Noh, Z Allahyari, AR Oganov, CJ Pickard, A Aspuru-Guzik, Y Jung",
